@@ -1,0 +1,37 @@
+{
+  "network": "Stellar Testnet",
+  "layer": "classic comparator; not Soroban",
+  "timestamp": "2026-12-15T05:15:09.696Z",
+  "asset": {
+    "code": "DEMOUSD",
+    "issuer": "GC45EHWKB5RUVZYZIZZZPMRMFXXIJK4K6GJ6HRID63EX3UJSVVGK37KC"
+  },
+  "claimant": "GC324XOZE3BD2Q55FWVDBIROQH7OENGIYAKVQVQJ4YPJUYJYD6ZSNVDE",
+  "accountCreation": "4d85650560eae8740fe46f5453e2037df4d739aa0cf4cd785e486de7e2f04c7a",
+  "rollback": {
+    "hash": "cafbedd8003fb20ee67c0dfe43abd93e96ed2892dc1eed8a5896f544045e455d",
+    "rejection": {
+      "transaction": "tx_failed",
+      "operations": [
+        "op_success",
+        "op_success",
+        "op_line_full"
+      ]
+    },
+    "before": {
+      "xlm": "1.0000000",
+      "demoUsd": null
+    },
+    "after": {
+      "xlm": "1.0000000",
+      "demoUsd": null
+    }
+  },
+  "success": {
+    "hash": "3f0f60fcf06834d8b15c45af4edcfd9a0bf6618a6f7707b71895d3f6701e6174",
+    "after": {
+      "xlm": "1.5000000",
+      "demoUsd": "30.0000000"
+    }
+  }
+}
