@@ -1,0 +1,5 @@
+node_modules/
+classic-evidence.json
+soroban-evidence.json
+target/
+.env

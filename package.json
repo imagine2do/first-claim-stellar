@@ -1,0 +1,19 @@
+{
+  "name": "first-claim-testnet",
+  "version": "1.0.0",
+  "description": "Testnet-only Stellar Soroban first reward demonstrator",
+  "scripts": {
+    "test": "node --check classic-baseline.mjs && node --check soroban-demo.mjs && node --check verify-published.mjs",
+    "demo": "node classic-baseline.mjs",
+    "demo:soroban": "node soroban-demo.mjs",
+    "verify": "cargo build --locked --release --target wasm32v1-none && npm run demo:soroban",
+    "evidence": "node verify-published.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "dependencies": {
+    "@stellar/stellar-sdk": "17.5.0"
+  },
+  "license": "MIT"
+}
