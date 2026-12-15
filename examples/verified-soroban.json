@@ -1,0 +1,30 @@
+{
+  "network": "testnet",
+  "token": {
+    "code": "DEMOUSD",
+    "issuer": "GBQCORVWW6BPZ4KDRTMQMQFFPWCHWAGMIF32NEMC5MR334GNXHKI3NBU",
+    "contract": "CCFWEYY7MRBD42AF7VDNUFPJJ5KCHU7F5SDTYUQTC7TVQTMPRKNVOS7N"
+  },
+  "fixture": {
+    "contract": "CB3TNOSNFH6ELZUKGEHSVN6VEFV4UUWZ6IYXCFJUZIDNX4XNN2ZGIGBM",
+    "deployment": "a8aafb79e602a364edbb13e8242e6914e2cb1fdb967ce945752f0ee2db2efaaf",
+    "wasm": "b95266800c7b261367db74ebaadf0a5059421a76dcceb7b8c97df2837c1033e1"
+  },
+  "router": {
+    "contract": "CDHEOACRAWP5WGTRCZL4OFIP6WWMQ2V53XOQXSZJQVD25XBUN3S2IDLA",
+    "deployment": "b10f49ade448f86aac282bacffac71ed53abbbb8a454421e2b6c6810d7dda67c",
+    "wasm": "f04c24a1195ab5a60c6d8c12335797754caaa379f4c8b8ff6ccc05a1ca8e4545"
+  },
+  "setup": "af8b2fe2c797fc42df46fff7c984fb3f5f3f9191ea207ff99471bdbb7de8efc4",
+  "success": "754c4ae820047fc23b1fd6561c93a8e8ffb73e317871b4140fc6f9bf5a6e08e4",
+  "recovered": "7d5a1d0ff2d681d126d7dc4a0fa42ed22ec1dc92e4e0fe053a214b3d07f1aa88",
+  "scenarios": {
+    "missingTrustline": "simulation rejected",
+    "noPayoutInventory": "simulation rejected; not submitted",
+    "repeat": "simulation rejected"
+  },
+  "recipients": [
+    "GB62MI7GI3H4BD6YG6HVPPA6JE7LTDKWP45HQN7DHTMMGLR3KXZBEWNA",
+    "GCAGEOO7J4G3LJHDYYSXIMLVQZDBVU2GW5NOAP5L4NOOG3MK6FOON77L"
+  ]
+}
